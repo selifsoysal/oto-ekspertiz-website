@@ -1,0 +1,124 @@
+﻿.md-left {
+	padding: 2em 1em 0 0;
+}
+
+.md-right {
+	padding: 2em 0 0 1em;
+}
+
+.md-mid {
+	padding: 2em 1em 0;
+}
+
+.lg-left {
+	padding: 2em 1em 0 0;
+}
+
+.lg-right {
+	padding: 2em 0 0 1em;
+}
+
+.lg-mid {
+	padding: 2em 1em 0;
+}
+
+.col-block {
+	height: 100%;
+	padding: 2.4em 3em;
+	text-align: center;
+	border: 1px solid #EEE;
+	-ms-border-radius: 0 0 20px 20px;
+	border-radius: 0 0 20px 20px;
+	-webkit-box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+	-ms-box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+	box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+}
+
+	.col-block h5 {
+		font-size: 1.4em;
+		font-weight: 600;
+	}
+
+	.col-block p {
+		margin-top: 1em;
+		font-size: 1.1em;
+		text-align: justify;
+	}
+
+.block-red {
+	color: #fff;
+	background-color: #d12027;
+}
+
+.block-gray {
+	color: #333;
+	background-color: rgb(186, 176, 176);
+}
+
+.block-antrasit {
+	color: #fff;
+	background-color: rgb(52, 46, 46);
+}
+
+.page-photo {
+	width: 100%;
+	height: 400px;
+	margin-top: -8em;
+	background: url(../media/img/kurumsal-bg.jpg);
+	background-size: 100%;
+	background-repeat: no-repeat;
+	background-position: center center;
+}
+
+.row-mission{
+	margin-top: -7em;
+}
+
+.mission {
+	color: #333;
+}
+
+	.mission p {
+		margin-top: .8em;
+		font-size: 1.1em;
+		text-align: justify;
+	}
+
+@media (max-width: 992px) {
+	.lg-left {
+		padding: 2em 0 0 0;
+	}
+
+	.lg-right {
+		padding: 2em 0 0 0;
+	}
+
+	.lg-mid {
+		padding: 2em 0 0;
+	}
+}
+
+@media (max-width: 768px) {
+	.md-left {
+		padding: 2em 0 0 0;
+	}
+
+	.md-right {
+		padding: 2em 0 0 0;
+	}
+
+	.md-mid {
+		padding: 2em 0 0;
+	}
+
+	.row-mission{
+		margin-top: -4em;
+	}
+}
+
+@media (max-width: 576px) {
+	.row-mission{
+		margin-top: -9em;
+	}
+}
+

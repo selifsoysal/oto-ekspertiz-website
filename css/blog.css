@@ -1,0 +1,16 @@
+﻿.col-blog {
+	padding: 2em 0;
+}
+
+.text-blog {
+	padding: 2em;
+	background-color: rgb(237, 239, 239);
+	-ms-border-radius: 30px;
+	border-radius: 30px;
+}
+
+@media (max-width: 576px) {
+	.col-blog {
+		padding: 1em 0;
+	}
+}

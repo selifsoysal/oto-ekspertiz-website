@@ -1,0 +1,22 @@
+.col-pkt {
+	padding: 2em 0;
+	text-align: center;
+}
+
+.pkt-left {
+	padding: 2em 1em 0 0;
+}
+
+.pkt-right {
+	padding: 2em 0 0 1em;
+}
+
+.pkt-mid {
+	padding: 2em 1em;
+}
+
+@media (max-width: 768px) {
+	.col-pkt {
+		padding: 2em 0 0;
+	}
+}

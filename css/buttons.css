@@ -1,0 +1,99 @@
+﻿.button {
+	overflow: hidden;
+	position: relative;
+	-webkit-box-shadow: 0 0 0 0 transparent;
+	-ms-box-shadow: 0 0 0 0 transparent;
+	box-shadow: 0 0 0 0 transparent;
+	-webkit-transition: all 0.2s ease-in;
+	-moz-transition: all 0.2s ease-in;
+	-ms-transition: all 0.2s ease-in;
+	-o-transition: all 0.2s ease-in;
+	transition: all 0.2s ease-in;
+	text-decoration: none;
+	text-align: center;
+}
+
+	.button:active {
+		-webkit-box-shadow: 0 0 0 0 transparent;
+		-ms-box-shadow: 0 0 0 0 transparent;
+		box-shadow: 0 0 0 0 transparent;
+		-webkit-transition: box-shadow 0.2s ease-in;
+		-moz-transition: box-shadow 0.2s ease-in;
+		-ms-transition: box-shadow 0.2s ease-in;
+		-o-transition: box-shadow 0.2s ease-in;
+		transition: box-shadow 0.2s ease-in;
+	}
+
+	.button::before {
+		content: '';
+		display: block;
+		width: 0px;
+		height: 86%;
+		position: absolute;
+		top: 7%;
+		left: 0%;
+		-ms-opacity: 0;
+		opacity: 0;
+		background: #fff;
+		-webkit-box-shadow: 0 0 50px 30px #fff;
+		-ms-box-shadow: 0 0 50px 30px #fff;
+		box-shadow: 0 0 50px 30px #fff;
+		-webkit-transform: skewX(-20deg);
+		-moz-transform: skewX(-20deg);
+		-ms-transform: skewX(-20deg);
+		-o-transform: skewX(-20deg);
+		transform: skewX(-20deg);
+	}
+
+	.button:hover {
+		box-shadow: 0 0 30px 5px rgb(86, 86, 86);
+		-webkit-transition: all 0.2s ease-out;
+		-moz-transition: all 0.2s ease-out;
+		-ms-transition: all 0.2s ease-out;
+		-o-transition: all 0.2s ease-out;
+		transition: all 0.2s ease-out;
+	}
+
+		.button:hover::before {
+			-webkit-animation: sh02 0.5s 0s linear;
+			-moz-animation: sh02 0.5s 0s linear;
+			animation: sh02 0.5s 0s linear;
+		}
+
+@keyframes sh02 {
+	from {
+		opacity: 0;
+		left: 0%;
+	}
+
+	50% {
+		opacity: 1;
+	}
+
+	to {
+		opacity: 0;
+		left: 100%;
+	}
+}
+
+.button-red {
+	color: #fff;
+	font-size: 1em;
+	font-weight: 500;
+	padding: 10px 20px;
+	border: 1px transparent;
+	background-color: #d12027;
+	-ms-border-radius: 6px;
+	border-radius: 6px;
+}
+
+.button-white {
+	color: #fff;
+	font-size: .7em;
+	font-weight: 400;
+	padding: 6px 12px;
+	border: 1px solid white;
+	background-color: transparent;
+	-ms-border-radius: 6px;
+	border-radius: 6px;
+}

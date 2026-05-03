@@ -1,0 +1,20 @@
+.col-left {
+	padding: 2em 1em 0 0;
+}
+
+.col-right {
+	padding: 2em 0 0 1em;
+}
+
+	.col-left img,
+	.col-right img {
+		border-radius: 16px;
+		border: 2px solid #d12027;
+	}
+
+@media (max-width:768px) {
+	.col-left,
+	.col-right {
+		padding: 2em 0 0;
+	}
+}
